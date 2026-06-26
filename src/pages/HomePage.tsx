@@ -25,7 +25,7 @@ export default function HomePage() {
         text: "View Deals",
         href: "#deals",
       }}
-      imageSrc="http://img.b2bpic.net/free-photo/team-local-farmers-selling-natural-bio-produce_482257-77615.jpg"
+      imageSrc="https://images.pexels.com/photos/9070106/pexels-photo-9070106.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&id=9070106"
     />
     </SectionErrorBoundary>
   </div>
